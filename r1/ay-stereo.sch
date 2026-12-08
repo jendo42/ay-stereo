@@ -7348,7 +7348,10 @@ location to separate A, B, C channels.
  and 2nd one on C204 (right pin)
 - For +2A / +3 mainboard:
  left leg of R63
- and right leg of R64</text>
+ and right leg of R64
+
+* ACB is pre-set by trace, to reconfigure
+cut the 1-2 paths on SJ1/SJ2 and connect 2-3</text>
 <wire x1="10.16" y1="17.78" x2="25.4" y2="17.78" width="0.1524" layer="97"/>
 <wire x1="10.16" y1="12.7" x2="10.16" y2="7.62" width="0.1524" layer="97"/>
 <wire x1="10.16" y1="7.62" x2="-5.08" y2="7.62" width="0.1524" layer="97"/>
