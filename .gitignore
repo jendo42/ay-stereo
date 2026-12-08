@@ -1,0 +1,6 @@
+*.[bs]#[0-9]
+*.fus
+*.chp
+*.jed
+*.pin
+*.lck
