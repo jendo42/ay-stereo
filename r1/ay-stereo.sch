@@ -7267,8 +7267,8 @@ W = angled&lt;p&gt;
 <part name="GND2" library="supply1" deviceset="GND" device=""/>
 <part name="C1" library="resistor" deviceset="C-EU" device="C0805" value="2.2nF"/>
 <part name="C2" library="resistor" deviceset="C-EU" device="C0805" value="2.2nF"/>
-<part name="C3" library="resistor" deviceset="C-EU" device="C0805" value="220pF"/>
-<part name="C4" library="resistor" deviceset="C-EU" device="C0805" value="220pF"/>
+<part name="C3" library="resistor" deviceset="C-EU" device="C0805" value="220nF"/>
+<part name="C4" library="resistor" deviceset="C-EU" device="C0805" value="220nF"/>
 <part name="X1" library="con-lstb" deviceset="MA06-1" device=""/>
 <part name="R9" library="rcl" deviceset="R-EU_" device="R0805"/>
 <part name="R10" library="rcl" deviceset="R-EU_" device="R0805"/>
